@@ -32,7 +32,7 @@
   },
   "packageManager": "pnpm@9.15.4",
   "dependencies": {
-    "@anthropic-ai/sandbox-runtime": "^0.0.10",
+    "@anthropic-ai/sandbox-runtime": "^0.0.16",
     "@themaximalist/llm.js": "^1.0.3",
     "chalk": "^5.6.2",
     "cli-spinners": "^3.3.0",
